@@ -1,0 +1,57 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+
+@theme {
+    --font-sans: 'Inter', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+    --color-waves-50: #eff8f9;
+    --color-waves-100: #d6ecef;
+    --color-waves-200: #b2dae0;
+    --color-waves-300: #7dc0cb;
+    --color-waves-400: #419cab;
+    --color-waves-500: #268090;
+    --color-waves-600: #0b5d6b;
+    --color-waves-700: #084b57;
+    --color-waves-800: #073d47;
+    --color-waves-900: #06333c;
+
+    --color-spirits-400: #9da3b6;
+    --color-spirits-500: #81879e;
+    --color-spirits-600: #686e85;
+    --color-spirits-700: #52576b;
+}
+
+@layer base {
+    body {
+        background-color: #f3f6f8;
+        color: #0f172a;
+        -webkit-font-smoothing: antialiased;
+    }
+}
+
+/* Custom sleek scrollbars for dense data tables */
+.waves-scroll::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+.waves-scroll::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+
+.waves-scroll::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 9999px;
+}
+
+.waves-scroll::-webkit-scrollbar-thumb:hover {
+    background: #0b5d6b;
+}
+
+[x-cloak] {
+    display: none !important;
+}
